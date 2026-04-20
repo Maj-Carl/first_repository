@@ -5,7 +5,7 @@ import time
 import pandas as pd
 import get_st_data as gd
 
-加一句话
+加一句话a
 
 class GoldenCrossStrategy(bt.Strategy):
     params = (
